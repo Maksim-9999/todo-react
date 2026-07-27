@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { BASE_URL } from "@/shared/constants";
 
 const getCurrentPath = () => {
   const pathname = window.location.pathname;
