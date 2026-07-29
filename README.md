@@ -1,16 +1,70 @@
-# React + Vite
+# 📝 Todo React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, fast **Todo application** built with **React 19** and **Vite**, backed by a real REST API powered by **JSON Server** — simulating a full backend environment for creating, updating, and deleting tasks in real time.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- ✅ Create, update, and delete tasks
+- 🔄 Real-time saving — every change is persisted through the API
+- 📌 Task status updates (e.g. done / pending)
+- ⚡ Instant, snappy UI powered by Vite's HMR
+- 🌐 Deployed and live on GitHub Pages
 
-## React Compiler
+## 🛠 Built with
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Layer         | Tech |
+|---------------|------|
+| Framework     | [React 19](https://react.dev/) |
+| Build tool    | [Vite](https://vitejs.dev/) |
+| Styling       | Sass (SCSS) |
+| Mock backend  | [JSON Server](https://github.com/typicode/json-server) |
+| Linting       | ESLint |
+| Deployment    | [gh-pages](https://www.npmjs.com/package/gh-pages) |
 
-## Expanding the ESLint configuration
+## 📁 Project structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+todo-react/
+├── src/               # React components, styles, logic
+├── db.json5            # Mock database for JSON Server
+├── index.html
+├── vite.config.js
+└── eslint.config.js
+```
+
+## 🚀 Getting started
+
+Clone the repo and install dependencies:
+
+```bash
+git clone https://github.com/Maksim-9999/todo-react.git
+cd todo-react
+npm install
+```
+
+Run the app — you'll need **two terminals**, one for the frontend and one for the mock API:
+
+```bash
+# Terminal 1 — start the JSON Server API
+npm run server
+
+# Terminal 2 — start the Vite dev server
+npm run dev
+```
+
+The app will be available at `http://localhost:5173` (API at `http://localhost:3001`).
+
+## 📦 Build & Deploy
+
+```bash
+npm run build      # production build
+npm run deploy      # build + publish to GitHub Pages
+```
+
+## 📝 Notes
+
+This project was built as a practice exercise to work with React state management, REST API integration, and a real (albeit local) client-server architecture — going beyond a purely front-end static demo.
+
+## 📄 License
+
+This project is open for learning and reference purposes.
